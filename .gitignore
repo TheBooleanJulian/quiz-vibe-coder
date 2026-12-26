@@ -1,0 +1,4 @@
+# Local clutter from Windows/macOS file browsers.
+desktop.ini
+Thumbs.db
+.DS_Store
