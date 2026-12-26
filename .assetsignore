@@ -1,0 +1,6 @@
+# What Cloudflare must NOT serve. Only index.html and quiz.js are public.
+wrangler.jsonc
+.*
+tests
+docs
+*.md

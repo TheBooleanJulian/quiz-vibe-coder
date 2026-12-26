@@ -1,7 +1,7 @@
 # Vibe Coder Quiz — plan
 
 Date: 2026-12-26
-Status: built and pushed to GitHub (2026-12-26); not deployed
+Status: built, pushed to GitHub and deployed to Cloudflare Workers (2026-12-26)
 Project: `quiz-vibe-coder` (github.com/TheBooleanJulian/quiz-vibe-coder; local working copy `vibe-coder-quiz`)
 
 ## Goal
@@ -94,8 +94,8 @@ still reads as a blend rather than a contradiction.
 
 ## Out of scope
 
-Deployment, adding to the games hub, accounts, leaderboards, audio and analytics stay out
-of scope. (Creating the GitHub repository and registering it in `repos.toml` were requested
+Adding to the games hub, accounts, leaderboards, audio and analytics stay out of scope.
+Deployment to Cloudflare was added after the build, on request. (Creating the GitHub repository and registering it in `repos.toml` were requested
 after the build and done separately.)
 
 Note: `tests/quiz.test.mjs` is the test entry point; copy-result and hash helpers live inside

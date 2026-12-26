@@ -106,6 +106,6 @@ The UI was checked separately in headless Edge via Playwright: full keyboard and
 
 ## Status
 
-Public static project at [TheBooleanJulian/quiz-vibe-coder](https://github.com/TheBooleanJulian/quiz-vibe-coder). **Not deployed** yet and not listed in the games hub. Everything runs client-side: no backend, no secrets, no user data.
+Public static project at [TheBooleanJulian/quiz-vibe-coder](https://github.com/TheBooleanJulian/quiz-vibe-coder), live at **https://quiz-vibe-coder.thebooleanjulian.dev** on Cloudflare Workers (static assets, `npx wrangler deploy` from `main`). Not listed in the games hub. Everything runs client-side: no backend, no secrets, no user data.
 
 Built by TheBooleanJulian
