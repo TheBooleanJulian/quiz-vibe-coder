@@ -1,0 +1,16 @@
+// Cloudflare Workers static assets. Deploy with `npx wrangler deploy`. Served files: see .assetsignore.
+{
+  "name": "quiz-vibe-coder",
+  "compatibility_date": "2026-10-01",
+  "workers_dev": false,
+  "assets": {
+    "directory": "./",
+    "not_found_handling": "none"
+  },
+  "routes": [
+    {
+      "pattern": "quiz-vibe-coder.thebooleanjulian.dev",
+      "custom_domain": true
+    }
+  ]
+}
