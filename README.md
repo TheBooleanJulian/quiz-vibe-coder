@@ -98,7 +98,7 @@ The UI was checked separately in headless Edge via Playwright: full keyboard and
 
 ## Design notes
 
-- Styling follows the **Julian Unified UI** system. Tokens are copied from `tbj-brand/dist/tokens.css` into `index.html`; everything else reads `var(--token)`. Re-sync them from `tbj-brand` if the tokens change.
+- Styling follows the **Julian Unified UI** system. Tokens are copied from `thebooleanjulian-brand/dist/tokens.css` into `index.html`; everything else reads `var(--token)`. Re-sync them from `thebooleanjulian-brand` if the tokens change.
 - Fonts: Chakra Petch (display), IBM Plex Sans (body), JetBrains Mono (data) via Google Fonts, with system fallbacks so it still reads offline.
 - Dark is the default; light mode uses the same layout with darker accent ink. Text contrast and control borders were checked against the token pairs in both themes.
 - No emoji, no images in the app — inline stroke icons only. The cyan→magenta signal gradient appears only on the brand mark, progress bar and top vibe-mix bar.
